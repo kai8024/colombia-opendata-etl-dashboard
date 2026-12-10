@@ -1,1 +1,1 @@
-"""C?digo fuente del proyecto de datos abiertos."""
+"""Código fuente del proyecto de datos abiertos."""
