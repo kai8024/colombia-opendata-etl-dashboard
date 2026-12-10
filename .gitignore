@@ -1,0 +1,12 @@
+# Entornos y artefactos de Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Configuraci?n local y datos generados
+.env
+.streamlit/secrets.toml
+*.db
+*.db-*
+*.csv
