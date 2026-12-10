@@ -1,4 +1,4 @@
-"""Configuraci?n de logging para los puntos de entrada."""
+"""Configuración de logging para los puntos de entrada."""
 
 import logging
 import os

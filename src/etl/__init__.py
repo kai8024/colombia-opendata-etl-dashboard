@@ -1,1 +1,1 @@
-"""Extracci?n, transformaci?n y carga de datos."""
+"""Extracción, transformación y carga de datos."""

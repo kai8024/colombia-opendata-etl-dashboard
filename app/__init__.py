@@ -1,1 +1,1 @@
-"""Aplicaci?n interactiva de Streamlit."""
+"""Aplicación interactiva de Streamlit."""
