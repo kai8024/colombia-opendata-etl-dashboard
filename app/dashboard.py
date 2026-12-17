@@ -42,7 +42,8 @@ def figure_layout(fig: go.Figure, y_label: str, *, height: int) -> None:
 
 def render_charts(data: pd.DataFrame) -> None:
     timeline = data.set_index("fecha").asfreq("D")
-    mode = "lines+markers" if timeline["trm_cop"].isna().any() else "lines"
+    show_markers = len(timeline) == 1 or timeline["trm_cop"].isna().any()
+    mode = "lines+markers" if show_markers else "lines"
     trend = go.Figure()
     for field, name, color, dash in (
         ("trm_cop", "TRM diaria", "#047857", "solid"),
