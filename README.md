@@ -2,6 +2,8 @@
 
 Pipeline ETL en Python y dashboard interactivo para explorar la Tasa Representativa del Mercado (TRM) en pesos colombianos por dólar estadounidense. La fuente oficial publica el valor por intervalos de vigencia. El pipeline convierte esos intervalos en una serie diaria para consultar la tasa de una fecha, comparar periodos y analizar su variación.
 
+**[Abrir el dashboard en vivo](https://colombia-opendata-etl-dashboard.onrender.com)**. La aplicación está publicada en Render y puede consultarse desde cualquier navegador. [Última versión en GitHub](https://github.com/kai8024/colombia-opendata-etl-dashboard/releases/latest)
+
 La Superintendencia Financiera de Colombia publica el conjunto `32sa-8pi3` en Datos Abiertos Colombia con licencia CC BY-SA 4.0. La API JSON de Socrata es pública y la aplicación la consulta sin clave. [Ficha del conjunto](https://www.datos.gov.co/Econom-a-y-Finanzas/Tasa-de-Cambio-Representativa-del-Mercado-TRM/32sa-8pi3) · [API JSON](https://www.datos.gov.co/resource/32sa-8pi3.json) · [Licencia de los datos](https://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Arquitectura ETL
@@ -104,6 +106,8 @@ La imagen usa `python:3.11-slim` y ejecuta el dashboard con un usuario sin privi
 ## Despliegue
 
 ### Render
+
+La instancia publicada utiliza el Dockerfile, la rama `main` y el plan Free de Render, con despliegue automático al recibir nuevos commits. La primera visita tras un periodo de inactividad puede tardar aproximadamente un minuto. [Dashboard público](https://colombia-opendata-etl-dashboard.onrender.com) · [Condiciones del plan gratuito](https://render.com/docs/free)
 
 1. En Render, crea un **Web Service** y conecta este repositorio de GitHub desde **Git Provider**.
 2. Selecciona la rama `main` y el lenguaje **Docker**. El `Dockerfile` está en la raíz.
